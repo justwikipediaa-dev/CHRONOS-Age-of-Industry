@@ -1,0 +1,29 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "early_game_2"
+	group: ""
+	id: "3739173EA7CE93E2"
+	order_index: 1
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["1A3E8EAF5482B51C"]
+		hide_until_deps_complete: true
+		id: "0D2FABC36CBA43C7"
+		rewards: [{
+			id: "57F2814645A481EC"
+			type: "xp"
+			xp: 25
+		}]
+		size: 1.5d
+		tasks: [{
+			id: "2CF23FEEECB827CF"
+			item: "javd:portal_block"
+			type: "item"
+		}]
+		title: "Your own personal space"
+		x: -3.0d
+		y: 0.0d
+	}]
+	title: "Early game"
+}

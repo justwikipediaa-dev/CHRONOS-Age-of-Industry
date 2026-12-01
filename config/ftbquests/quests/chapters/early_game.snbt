@@ -1,0 +1,389 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "early_game"
+	group: ""
+	icon: "minecraft:white_bed"
+	id: "04E0A52EE47820B7"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "330A32BAF80BB2A8"
+			rewards: [
+				{
+					id: "2AB36A300F3F7627"
+					item: "ftbquests:book"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2D20DB8A7CCB1364"
+					item: "minecraft:cooked_porkchop"
+					type: "item"
+				}
+			]
+			size: 1.25d
+			tasks: [{
+				id: "0698D178DEBF6E26"
+				title: "The beginning"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["330A32BAF80BB2A8"]
+			id: "58296CD5442124DE"
+			rewards: [{
+				id: "239958AD3897210A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				count: 16L
+				id: "1CE39DC7020C7A13"
+				item: { Count: 16, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			title: "Wood"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["58296CD5442124DE"]
+			id: "5763111A114908EA"
+			rewards: [{
+				id: "15E227964449EB48"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "79AAC9EB566D5632"
+				item: {
+					Count: 1
+					id: "minecraft:wooden_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5763111A114908EA"]
+			id: "616B432E582958E9"
+			rewards: [{
+				id: "6D1AD820DA4FC0C1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "14736875A0F5723A"
+					item: {
+						Count: 1
+						id: "minecraft:stone_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4C2F80F9B54755CA"
+					item: {
+						Count: 1
+						id: "minecraft:stone_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Stone tools"
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["616B432E582958E9"]
+			id: "11FF41726C525751"
+			rewards: [{
+				id: "615217F98F9FBAB2"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3C08A29314212BFC"
+				item: "minecraft:furnace"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["11FF41726C525751"]
+			id: "429E1AE307FCF7CB"
+			rewards: [
+				{
+					count: 2
+					id: "2B6034B095DB9B05"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "5C676CFB65CB63F0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "26ACA8E23173621B"
+					item: { Count: 4, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "253D2822529F4559"
+					item: { Count: 2, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4DF50DD33A45ACA1"
+					item: { Count: 8, id: "minecraft:raw_copper" }
+					type: "item"
+				}
+			]
+			title: "Ores"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["429E1AE307FCF7CB"]
+			id: "16018C393CE264DA"
+			rewards: [{
+				id: "2D64F8BAEDA39E67"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "65986BC44BB4F7FB"
+					item: {
+						Count: 1
+						id: "gtceu:iron_hammer"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 2
+								MaxDamage: 255
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5C2B1C7657E3E74C"
+					item: {
+						Count: 1
+						id: "gtceu:iron_file"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								MaxDamage: 255
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "48815AECAE61CB36"
+					item: {
+						Count: 1
+						id: "gtceu:iron_pickaxe"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: {
+								TorchPlacing: 1b
+							}
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 2
+								MaxDamage: 255
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Early gregtech tools"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16018C393CE264DA"]
+			id: "26116A500251A686"
+			optional: true
+			rewards: [{
+				id: "15794811FABC8801"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "48620FD736F40F7A"
+				item: {
+					Count: 1
+					id: "gtceu:iron_mining_hammer"
+					tag: {
+						Damage: 0
+						DisallowContainerItem: 0b
+						GT.Behaviours: {
+							AoEColumn: 1
+							AoELayer: 0
+							AoERow: 1
+							MaxAoEColumn: 1
+							MaxAoELayer: 0
+							MaxAoERow: 1
+							TorchPlacing: 1b
+						}
+						GT.Tool: {
+							DefaultEnchantments: [ ]
+							HarvestLevel: 2
+							MaxDamage: 767
+							ToolSpeed: 4.8f
+						}
+						HideFlags: 2
+					}
+				}
+				type: "item"
+			}]
+			title: "Easy mode mining"
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["58296CD5442124DE"]
+			id: "5096F8F1B5EFF121"
+			optional: true
+			rewards: [{
+				id: "69B7EED1450AE20C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7ABADD7B34FEE606"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:beds)"
+					}
+				}
+				title: "Any #minecraft:beds"
+				type: "item"
+			}]
+			title: "Sleeping"
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["16018C393CE264DA"]
+			id: "7270C32A199A8EBD"
+			rewards: [
+				{
+					id: "0B59471C23609F2C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "369F6D2660F6F8F1"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6A7DDF7DB7FAC472"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			title: "DIAMONDS!!!"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7270C32A199A8EBD"]
+			id: "1A3E8EAF5482B51C"
+			rewards: [{
+				id: "15F7AEE74222815E"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "2C0F89DA529CDF96"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "16CDB0ED8C51A5B4"
+					item: { Count: 8, id: "minecraft:obsidian" }
+					type: "item"
+				}
+			]
+			title: "Obsidian"
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["616B432E582958E9"]
+			id: "49BCB7FABA521AE1"
+			optional: true
+			rewards: [{
+				id: "598C1344DB68B80C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "12DFE0D97B503C6F"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(curios:back)"
+					}
+				}
+				title: "Any #curios:back"
+				type: "item"
+			}]
+			title: "Early storage"
+			x: 5.5d
+			y: 5.0d
+		}
+	]
+	title: "Super early game"
+}
